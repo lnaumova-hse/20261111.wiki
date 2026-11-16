@@ -8,4 +8,7 @@
 | -- | -- | -- |
 | nkjj | kjlh | j;oj |
 
+[Это текст ссылки](https://ya.ru)
+
+![Это изображение](https://lpgenerator.ru/blog/2019/07/11/sekretnaya-istoriya-logotipa-google/)
 Welcome to the 20261111 wiki!
