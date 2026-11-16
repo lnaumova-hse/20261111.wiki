@@ -10,5 +10,5 @@
 
 [Это текст ссылки](https://ya.ru)
 
-![Это изображение](https://lpgenerator.ru/blog/2019/07/11/sekretnaya-istoriya-logotipa-google/)
+![Какое-то описание изображения](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1HE51g1QFrOdlhF0eLqVjsYNknuh_bIdCYqjAj1sg3g&s=10)
 Welcome to the 20261111 wiki!
