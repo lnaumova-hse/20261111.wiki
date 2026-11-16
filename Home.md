@@ -10,5 +10,7 @@
 
 [Это текст ссылки](https://ya.ru)
 
+[Ссылка на мою вторую страницу](HSE)
+
 ![Какое-то описание изображения](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1HE51g1QFrOdlhF0eLqVjsYNknuh_bIdCYqjAj1sg3g&s=10)
 Welcome to the 20261111 wiki!
